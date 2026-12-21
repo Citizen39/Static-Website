@@ -1,5 +1,5 @@
 /* ============================================================
-   Citizen39 — site script.
+   Citizen39 site script.
    No dependencies. Each page is its own HTML file, so this only
    drives the mobile navigation toggle. (Old /#/page links are
    redirected by a small inline script in the home page's <head>.)
