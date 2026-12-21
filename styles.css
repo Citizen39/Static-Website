@@ -444,6 +444,38 @@ body {
 }
 
 /* ============================================================
+   Data Health Check page
+   ============================================================ */
+
+.dhc__actions { margin-top: 30px; }
+.faq {
+  margin: 0;
+  border-top: 1px solid var(--line-2);
+  max-width: 860px;
+}
+.faq__item {
+  display: grid;
+  grid-template-columns: minmax(0, 300px) minmax(0, 1fr);
+  gap: 12px clamp(24px, 4vw, 56px);
+  padding: 24px 0;
+  border-bottom: 1px solid var(--line-2);
+}
+.faq dt {
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: -.2px;
+}
+.faq dd {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+@media (max-width: 720px) {
+  .faq__item { grid-template-columns: 1fr; }
+}
+
+/* ============================================================
    How we work
    ============================================================ */
 

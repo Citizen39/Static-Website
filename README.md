@@ -9,6 +9,7 @@ It is plain HTML, CSS and a little JavaScript. There is no build step, no framew
 ```
 index.html                Home page (/)
 services/index.html       /services/
+data-health-check/index.html  /data-health-check/ (the starter offer)
 about/index.html          /about/
 contact/index.html        /contact/
 privacy/index.html        /privacy/
@@ -42,7 +43,7 @@ The local server does not apply `staticwebapp.config.json`. Unknown addresses th
 
 ### The header and footer appear on every page
 
-Each page is a complete HTML file, so the top bar, header, navigation, closing call-to-action band and footer are repeated in all seven pages. **A change to any of them has to be made in every `index.html`**, plus the logo and links in `404.html`.
+Each page is a complete HTML file, so the top bar, header, navigation, closing call-to-action band and footer are repeated in all eight pages. **A change to any of them has to be made in every `index.html`**, plus the logo and links in `404.html`.
 
 Search and replace across the HTML files is the quickest way to do this. Afterwards, search for the old text to confirm nothing was missed.
 
