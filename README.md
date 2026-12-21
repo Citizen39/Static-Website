@@ -74,7 +74,9 @@ The site copy uses no em dashes. Use a comma, colon, full stop or parentheses in
 
 Each legal page shows a "Last updated" date. Change it whenever the policy text changes, and update that page's `<lastmod>` in `sitemap.xml` to match.
 
-The Cookies Policy says the site sets no cookies. **If you add analytics or any other tool that sets cookies, update the Cookies Policy and the Privacy Policy first**, and add a consent banner where the law requires one.
+The site uses Microsoft Clarity for analytics (project `zwod78y6ux`). Its tag sits in the `<head>` of every page, including `404.html`, and it is the only thing on the site that sets cookies. The Cookies Policy and Privacy Policy describe it. **If you add or remove any tool that sets cookies or collects visitor data, update both policies first**, and add a consent banner where the law requires one.
+
+Clarity's dashboard is at <https://clarity.microsoft.com>.
 
 ### Share image
 
