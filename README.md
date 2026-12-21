@@ -16,7 +16,7 @@ terms/index.html          /terms/
 cookies/index.html        /cookies/
 404.html                  Page shown for unknown addresses
 styles.css                All styles; colours, fonts and spacing are variables at the top
-main.js                   Mobile menu toggle only
+main.js                   Mobile menu toggle and Clarity click events
 assets/                   Share image (og-image.png), SVG favicon, Apple touch icon
 favicon.ico               Browser tab icon
 robots.txt, sitemap.xml   Search engine files
@@ -77,6 +77,8 @@ Each legal page shows a "Last updated" date. Change it whenever the policy text 
 The site uses Microsoft Clarity for analytics (project `zwod78y6ux`). Its tag sits in the `<head>` of every page, including `404.html`, and it is the only thing on the site that sets cookies. The Cookies Policy and Privacy Policy describe it. **If you add or remove any tool that sets cookies or collects visitor data, update both policies first**, and add a consent banner where the law requires one.
 
 Clarity's dashboard is at <https://clarity.microsoft.com>.
+
+`main.js` sends two Clarity custom events for leads: `phone_click` and `email_click`, fired by any `tel:` or `mailto:` link on the site. Each also sets a `contact_link` tag with the page and area clicked, such as `/contact/ main` or `/about/ footer`. In Clarity, filter by these under Custom events and Custom tags.
 
 ### Share image
 
