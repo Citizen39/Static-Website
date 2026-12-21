@@ -824,6 +824,7 @@ body {
   transition: color var(--t);
 }
 .footer-col__links a:hover { color: #fff; }
+.footer-col__links span { color: #9b948a; }
 
 .footer-bottom {
   border-top: 1px solid var(--footer-line);
