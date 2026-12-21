@@ -1,8 +1,7 @@
 /* ============================================================
-   Citizen39 — client-side hash router + contact form.
+   Citizen39 — client-side hash router.
    No dependencies. Content lives in the HTML; this only toggles
-   which <section.page> is visible, reflects it in the URL hash,
-   and drives the contact form's success state.
+   which <section.page> is visible and reflects it in the URL hash.
    ============================================================ */
 
 (function () {
@@ -38,10 +37,6 @@
     var cta = document.getElementById('cta-band');
     if (cta) cta.classList.toggle('hidden', !!NO_CTA[page]);
 
-    // Reset the contact form's success state whenever we (re)enter a page,
-    // mirroring the prototype's go() which clears `submitted` on navigation.
-    resetContactForm();
-
     closeMobileNav();
 
     // Instant scroll to top on page switch.
@@ -68,52 +63,6 @@
       var open = nav.classList.toggle('open');
       toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
     });
-  }
-
-  /* ---- Contact form ----------------------------------------- */
-
-  var form = document.getElementById('contact-form');
-  var success = document.getElementById('form-success');
-  var successMsg = document.getElementById('form-success-msg');
-  var sendAnother = document.getElementById('send-another');
-
-  function resetContactForm() {
-    if (!form || !success) return;
-    form.reset();
-    form.classList.remove('hidden');
-    success.classList.add('hidden');
-  }
-
-  if (form) {
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-
-      // Native HTML5 validation (required + type=email). The form carries
-      // `novalidate` so we trigger the browser UI explicitly and bail if invalid.
-      if (!form.checkValidity()) {
-        form.reportValidity();
-        return;
-      }
-
-      // No backend: submission is simulated client-side. If a real endpoint is
-      // added later, POST here and keep the success state on a 2xx response.
-      var name = (form.elements['name'].value || '').trim();
-      var first = name ? name.split(/\s+/)[0] : '';
-      if (successMsg) {
-        successMsg.textContent = 'Thank you' + (first ? ', ' + first : '') +
-          ' — a member of the Citizen39 team will be in touch within one business day.';
-      }
-
-      form.classList.add('hidden');
-      success.classList.remove('hidden');
-
-      try { window.scrollTo({ top: 0, behavior: 'instant' }); }
-      catch (err) { window.scrollTo(0, 0); }
-    });
-  }
-
-  if (sendAnother) {
-    sendAnother.addEventListener('click', resetContactForm);
   }
 
   /* ---- Boot -------------------------------------------------- */
