@@ -337,6 +337,9 @@ body {
   grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
   gap: 1px;
 }
+.matrix--four {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+}
 .matrix--values {
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
 }
@@ -574,6 +577,22 @@ body {
   color: var(--ink-soft);
   margin: 0 0 22px;
   max-width: 66ch;
+}
+.service-row__cta {
+  display: inline-block;
+  margin-top: 22px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--accent);
+  text-decoration: none;
+}
+.service-row__cta:hover { text-decoration: underline; }
+.services__head { margin: clamp(16px, 3vw, 28px) 0 0; }
+.services__offer-actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  align-self: center;
 }
 .chips {
   display: flex;
