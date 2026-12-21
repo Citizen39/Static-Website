@@ -676,6 +676,7 @@ body {
   margin: 0 0 40px;
   max-width: 46ch;
 }
+.contact__actions { margin: -12px 0 44px; }
 .contact-info {
   display: flex;
   flex-direction: column;

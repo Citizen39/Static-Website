@@ -78,7 +78,7 @@ The site uses Microsoft Clarity for analytics (project `zwod78y6ux`). Its tag si
 
 Clarity's dashboard is at <https://clarity.microsoft.com>.
 
-`main.js` sends two Clarity custom events for leads: `phone_click` and `email_click`, fired by any `tel:` or `mailto:` link on the site. Each also sets a `contact_link` tag with the page and area clicked, such as `/contact/ main` or `/about/ footer`. In Clarity, filter by these under Custom events and Custom tags.
+`main.js` sends three Clarity custom events for leads: `phone_click`, `email_click` and `booking_click`, fired by any `tel:`, `mailto:` or Microsoft Bookings link on the site. Each also sets a `contact_link` tag with the page and area clicked, such as `/contact/ main` or `/about/ footer`. In Clarity, filter by these under Custom events and Custom tags.
 
 ### Share image
 

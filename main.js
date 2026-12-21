@@ -32,8 +32,9 @@
 
   /* ---- Lead tracking (Microsoft Clarity custom events) ------- */
 
-  // Every click on a tel: or mailto: link sends one Clarity event:
-  //   phone_click  or  email_click
+  // Every click on a tel:, mailto: or Microsoft Bookings link sends one
+  // Clarity event:
+  //   phone_click, email_click  or  booking_click
   // plus a session tag saying which page and part of the page it
   // came from, e.g. contact_link = "/contact/ main". In Clarity, filter
   // recordings and dashboards by these under Custom events and Custom tags.
@@ -48,11 +49,15 @@
   }
 
   document.addEventListener('click', function (e) {
-    var link = e.target.closest && e.target.closest('a[href^="tel:"], a[href^="mailto:"]');
+    var link = e.target.closest && e.target.closest(
+      'a[href^="tel:"], a[href^="mailto:"], a[href^="https://bookings.cloud.microsoft/"]');
     if (!link || typeof window.clarity !== 'function') return;
 
-    var isPhone = link.getAttribute('href').indexOf('tel:') === 0;
-    window.clarity('event', isPhone ? 'phone_click' : 'email_click');
+    var href = link.getAttribute('href');
+    var name = href.indexOf('tel:') === 0 ? 'phone_click'
+             : href.indexOf('mailto:') === 0 ? 'email_click'
+             : 'booking_click';
+    window.clarity('event', name);
     window.clarity('set', 'contact_link', location.pathname + ' ' + areaOf(link));
   });
 })();
