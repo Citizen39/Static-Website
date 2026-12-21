@@ -376,6 +376,71 @@ body {
 }
 
 /* ============================================================
+   Home: lead services (pillars) + starter offer
+   ============================================================ */
+
+.matrix--pillars {
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+}
+.pillar { padding: clamp(32px, 4vw, 44px) clamp(28px, 3.5vw, 40px); }
+.pillar__name {
+  font-weight: 800;
+  font-size: clamp(24px, 2.6vw, 30px);
+  letter-spacing: -.8px;
+  line-height: 1.1;
+  margin: 0 0 14px;
+}
+.pillar .matrix__desc { font-size: 16px; margin-bottom: 24px; }
+.pillar .chips { margin-top: auto; }
+
+.offer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: clamp(32px, 5vw, 72px);
+  align-items: start;
+}
+.offer__title {
+  font-weight: 800;
+  font-size: clamp(30px, 4vw, 40px);
+  letter-spacing: -1px;
+  line-height: 1.1;
+  margin: 0 0 18px;
+}
+.offer__text {
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  max-width: 46ch;
+  margin: 0 0 28px;
+}
+.offer__steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--line-2);
+}
+.offer__steps li {
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  gap: 12px;
+  padding: 22px 0;
+  border-bottom: 1px solid var(--line-2);
+}
+.offer__num { font-size: 14px; font-weight: 800; color: var(--accent); padding-top: 3px; }
+.offer__steps h3 {
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: -.2px;
+  margin: 0 0 6px;
+}
+.offer__steps p {
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--muted);
+  margin: 0;
+}
+
+/* ============================================================
    How we work
    ============================================================ */
 
