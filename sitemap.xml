@@ -1,10 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Pages are currently hash routes (#/services etc.), which search engines
-     treat as the home page, so only "/" is listed. Add each page here once
-     the site is split into real URLs. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.citizen39.com/</loc>
     <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://www.citizen39.com/services/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://www.citizen39.com/about/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://www.citizen39.com/contact/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://www.citizen39.com/privacy/</loc>
+    <lastmod>2026-06-29</lastmod>
+  </url>
+  <url>
+    <loc>https://www.citizen39.com/terms/</loc>
+    <lastmod>2026-06-29</lastmod>
+  </url>
+  <url>
+    <loc>https://www.citizen39.com/cookies/</loc>
+    <lastmod>2026-06-29</lastmod>
   </url>
 </urlset>
